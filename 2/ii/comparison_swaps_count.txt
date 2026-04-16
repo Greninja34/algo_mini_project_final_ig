@@ -1,0 +1,6 @@
+### 2. Exact Count of Comparisons and Swaps
+
+| Algorithm | Total Comparisons | Total Swaps on A | Matches Theoretical? |
+| :--- | :--- | :--- | :--- |
+| **Selection Sort** | 10 | 3 | Yes, comparisons = n(n-1)/2 = 10 |
+| **Bubble Sort** | 10 | 9 | Yes, naive formula = n(n-1)/2 = 10 |

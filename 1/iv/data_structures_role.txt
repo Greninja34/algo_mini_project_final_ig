@@ -1,0 +1,24 @@
+### 4. Role of Data Structures in the Efficiency of Solution (c)
+
+| Data Structure | Lookup Time | Insert Time | Space | Suitability for Duplicate Detection |
+| :--- | :--- | :--- | :--- | :--- |
+| **Hash Set** | O(1) expected | O(1) expected | O(n) | [Yes] Best in-memory approach. Reduces time from O(n^2) to expected O(n). |
+| **Balanced BST** | O(log n) | O(log n) | O(n) | Good alternative if output needs to be sorted. Total time O(n log n). |
+| **Unsorted Array** | O(n) | O(1) | O(n) | [No] O(n^2) total time. The "brute-force" baseline. |
+
+**Conclusion**: The use of a Hash Set is the critical enabling factor, effectively trading memory overhead for massive CPU processing gains.
+
+**Key Pseudocode:**
+```
+ALGORITHM FindDuplicates(Entries[1..n])
+    seen <- new HashSet()
+    duplicates <- new List()
+    FOR each entry e in Entries DO
+        IF e EXISTS IN seen THEN
+            APPEND e TO duplicates
+        ELSE
+            INSERT e INTO seen
+        END IF
+    END FOR
+    RETURN duplicates
+```

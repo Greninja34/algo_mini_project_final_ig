@@ -1,0 +1,9 @@
+## Intro: Overview 
+
+Overall summary table for the three problems given:
+
+| Sub-Problem | Problem Type | Design Strategy | Justification |
+| :--- | :--- | :--- | :--- |
+| **(a) finding the shortest path in a road network** | Graph — Shortest Path | Greedy | A local choice (taking the closest currently unvisited node) yields a globally optimal solution definitively because road edge distances are strictly non-negative. |
+| **(b) scheduling jobs on a single machine to minimise latency** | Combinatorial Optimisation | Greedy | Sorting independent jobs strictly by the earliest deadline criteria mathematically minimises the maximum latency uniformly. |
+| **(c) detecting duplicate entries in a large database** | Searching / Set Membership | Space-Time Tradeoff | Utilizing a structural Hashing overhead drastically condenses $O(n^2)$ brute physical sweeping arrays to an extremely efficient $O(n)$ data lookup profile. |

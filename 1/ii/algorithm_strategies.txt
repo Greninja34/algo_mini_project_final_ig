@@ -1,0 +1,13 @@
+### 2. State the appropriate algorithm design strategy and explain why it fits
+
+**(a) finding the shortest path in a road network**
+- **Strategy Selection**: Greedy Strategy (e.g., Dijkstra's Algorithm)
+- **Why it fits**: A greedy choice involves picking the currently closest unvisited node. This naturally and securely fits a road network where edge weights (representing physical distances) are strictly non-negative. This guarantees an optimal solution can be formulated without having to backtrack or exhaustively evaluate all possible network paths.
+
+**(b) scheduling jobs on a single machine to minimise latency**
+- **Strategy Selection**: Greedy Strategy (Earliest Deadline First)
+- **Why it fits**: Ordering entirely independent jobs based strictly on the earliest deadline mathematically minimizes the maximum latency across all tasks uniformly. It fits perfectly because an exchange argument proves that any inversion of the sorted temporal deadline order can only strictly increase the resulting latency bounds.
+
+**(c) detecting duplicate entries in a large database**
+- **Strategy Selection**: Hashing (Space-Time Tradeoff)
+- **Why it fits**: Finding duplicates using brute-force comparisons involves sweeping arrays iteratively which causes an $O(n^2)$ bottleneck. Hashing fits flawlessly because it leverages a memory tradeoff mapping, transforming the search overhead to expected $O(1)$ lookup and insertion routines. This mathematically condenses the entire database search down to a highly efficient linear $O(n)$ footprint.

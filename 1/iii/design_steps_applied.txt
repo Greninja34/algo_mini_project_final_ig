@@ -1,0 +1,24 @@
+### 3. Algorithm Design Process Applied to Problem (b) - Job Scheduling
+
+| Step | Application to Job Scheduling (Minimising Latency) |
+| :--- | :--- |
+| **1. Understand Problem** | Given jobs with processing times and deadlines, find sequence minimising max finish_time - deadline. |
+| **2. Identify Problem Type** | Combinatorial optimisation - searching for an optimal permutation. |
+| **3. Choose Strategy** | Greedy Strategy (Earliest Deadline First). |
+| **4. Design Algorithm** | Sort jobs ascending by deadline. Accumulate finish times to find maximum latency. |
+| **5. Prove Correctness** | Exchange Argument: Swapping any inversion (d_i > d_j where i precedes j) cannot increase maximum latency. |
+| **6. Analyse Complexity** | Sorting step governs complexity: O(n log n) time. O(1) extra space. |
+
+**Key Pseudocode:**
+```
+ALGORITHM ScheduleJobs(Jobs[1..n])
+    SORT Jobs in ascending order by Deadline
+    current_time <- 0
+    max_latency  <- 0
+    FOR each job j in Jobs DO
+        current_time <- current_time + j.ProcessingTime
+        latency <- max(0, current_time - j.Deadline)
+        max_latency <- max(max_latency, latency)
+    END FOR
+    RETURN max_latency
+```

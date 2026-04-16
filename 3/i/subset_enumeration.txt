@@ -1,0 +1,24 @@
+### 1. Enumeration of All Feasible Subsets
+
+For 4 items, we have 2^4 = 16 subsets. (0 means omitted, 1 means included).
+
+| Mask | Binary | Items Evaluated | Tot W | Tot V | Feasibility |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 0 | `0000` | {} | 0 | 0 | [Yes] Feasible |
+| 1 | `0001` | {Item 1} | 2 | 3 | [Yes] Feasible |
+| 2 | `0010` | {Item 2} | 3 | 4 | [Yes] Feasible |
+| 3 | `0011` | {1, 2} | 5 | 7 | [Yes] Feasible |
+| 4 | `0100` | {Item 3} | 4 | 5 | [Yes] Feasible |
+| 5 | `0101` | {1, 3} | 6 | 8 | [Yes] Feasible |
+| 6 | `0110` | {2, 3} | 7 | 9 | [Yes] Feasible |
+| 7 | `0111` | {1, 2, 3} | 9 | 12 | [No] Exceeded |
+| 8 | `1000` | {Item 4} | 5 | 6 | [Yes] Feasible |
+| 9 | `1001` | {1, 4} | 7 | 9 | [Yes] Feasible |
+| **10** | **`1010`** | **{2, 4}** | **8** | **10**| **[Yes] OPTIMAL** |
+| 11 | `1011` | {1, 2, 4} | 10 | 13 | [No] Exceeded |
+| 12 | `1100` | {3, 4} | 9 | 11 | [No] Exceeded |
+| 13 | `1101` | {1, 3, 4} | 11 | 14 | [No] Exceeded |
+| 14 | `1110` | {2, 3, 4} | 12 | 15 | [No] Exceeded |
+| 15 | `1111` | {1, 2, 3, 4} | 14 | 18 | [No] Exceeded |
+
+**Optimal Result**: Mask 10 (Binary `1010`) -> Items {2, 4} -> Weight = 8, Value = 10.

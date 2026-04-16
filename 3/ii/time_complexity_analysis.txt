@@ -1,0 +1,9 @@
+### 2. Time Complexity Formal Analysis
+
+**Time Complexity: Θ(n * 2^n)**
+- Total iterations generated via binary strings: 2^n
+- For every permutation, taking bitwise queries strictly takes n evaluations.  
+- Math total: n * 2^n operations.
+
+**Space Complexity: O(1)** (Auxiliary)
+- Does not rely on caching (No DP tables). Uses a single iterating integer for masking, keeping space constraints universally independent of node growth.

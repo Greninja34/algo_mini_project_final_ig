@@ -1,0 +1,4 @@
+## Q2. Brute-Force Selection Sort and Bubble Sort
+
+Consider an array A = [64, 25, 12, 22, 11].
+Input size n = 5

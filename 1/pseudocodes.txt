@@ -1,0 +1,58 @@
+### Q1(a) Shortest Path (Dijkstra's Algorithm)
+
+```text
+ALGORITHM Dijkstra(Graph, start_node)
+    // Initialize distances
+    for each node v in Graph.Vertices do
+        distance[v] <- infinity
+    distance[start_node] <- 0
+  
+    // Create a priority queue Q of all vertices
+    Q <- PriorityQueue(Graph.Vertices)
+  
+    while Q is not empty do
+        u <- Extract-Min(Q)
+      
+        for each neighbor v of u do
+            new_dist <- distance[u] + weight(u, v)
+            if new_dist < distance[v] then
+                distance[v] <- new_dist
+                Decrease-Key(Q, v, new_dist)
+    
+    return distance
+```
+
+### Q1(b) Job Scheduling (Earliest Deadline First)
+
+```text
+ALGORITHM ScheduleJobs(Jobs)
+    // Jobs is an array of (Name, ProcessingTime, Deadline)
+    // Sort greedily by earliest deadline
+    sort Jobs in ascending order by Deadline
+  
+    current_time <- 0
+    max_latency <- 0
+  
+    for current_job in Jobs do
+        current_time <- current_time + current_job.ProcessingTime
+        latency <- MAX(0, current_time - current_job.Deadline)
+        max_latency <- MAX(max_latency, latency)
+  
+    return (Jobs, max_latency)
+```
+
+### Q1(c) Duplicate Detection (Hashing)
+
+```text
+ALGORITHM FindDuplicates(Entries)
+    seen <- new HashSet()
+    duplicates <- new List()
+  
+    for each entry in Entries do
+        if entry exists in seen then
+            append entry to duplicates
+        else
+            insert entry into seen
+            
+    return duplicates
+```

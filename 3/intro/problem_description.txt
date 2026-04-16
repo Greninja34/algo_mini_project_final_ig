@@ -1,0 +1,5 @@
+## Q3. Exhaustive search for the 0/1 knapsack problem
+
+**Given:**
+- 4 Items: (w=2,v=3), (w=3,v=4), (w=4,v=5), (w=5,v=6)
+- Capacity W = 8

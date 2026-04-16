@@ -1,0 +1,6 @@
+### 4. Why Classified as Brute-Force?
+
+Both algorithms represent "brute-force" strategies because:
+1. **No Decomposition:** They do not divide the problem (like Merge Sort).
+2. **Exhaustive Iteration:** Both systematically iterate and physically compare all relevant elements without caching or intelligent data structures.
+3. **Obvious Approach:** They translate the physical sorting process strictly literally at the cost of high Θ(n^2) asymptotic complexity.

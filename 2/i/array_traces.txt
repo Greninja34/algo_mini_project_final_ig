@@ -1,0 +1,29 @@
+### 1. State of the Array After Each Pass
+
+**Selection Sort**
+In each pass i, find the minimum from the unsorted part and swap into position i.
+```text
++----------+----+----+----+----+----+-----------------------------------------+
+| State    |A[0]|A[1]|A[2]|A[3]|A[4]| Notes                                   |
++----------+----+----+----+----+----+-----------------------------------------+
+| Initial  | 64 | 25 | 12 | 22 | 11 |                                         |
+| Pass 1   | 11 | 25 | 12 | 22 | 64 | min=11 at idx 4, swapped with A[0]=64   |
+| Pass 2   | 11 | 12 | 25 | 22 | 64 | min=12 at idx 2, swapped with A[1]=25   |
+| Pass 3   | 11 | 12 | 22 | 25 | 64 | min=22 at idx 3, swapped with A[2]=25   |
+| Pass 4   | 11 | 12 | 22 | 25 | 64 | min=25 at idx 3, already pos (no swap)  |
++----------+----+----+----+----+----+-----------------------------------------+
+```
+
+**Bubble Sort**
+In each pass, compare adjacent pairs; largest bubbles to the top.
+```text
++----------+----+----+----+----+----+-----------------------------------------+
+| State    |A[0]|A[1]|A[2]|A[3]|A[4]| Notes                                   |
++----------+----+----+----+----+----+-----------------------------------------+
+| Initial  | 64 | 25 | 12 | 22 | 11 |                                         |
+| Pass 1   | 25 | 12 | 22 | 11 | 64 | 64 bubbles to position 4 (4 swaps)      |
+| Pass 2   | 12 | 22 | 11 | 25 | 64 | 25 bubbles to position 3 (3 swaps)      |
+| Pass 3   | 12 | 11 | 22 | 25 | 64 | 22 bubbles to position 2 (1 swap)       |
+| Pass 4   | 11 | 12 | 22 | 25 | 64 | 12 bubbles to position 1 (1 swap)       |
++----------+----+----+----+----+----+-----------------------------------------+
+```

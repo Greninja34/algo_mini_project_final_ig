@@ -1,0 +1,11 @@
+### 3. Best-Case and Worst-Case Comparison Counts (Size n)
+
+| Algorithm | Best-Case Comparisons | Worst-Case Comparisons | Best-Case Swaps | Worst-Case Swaps |
+| :--- | :--- | :--- | :--- | :--- |
+| **Selection Sort** | Θ(n^2) | Θ(n^2) | 0 | n - 1 |
+| **Bubble Sort (Naive)** | Θ(n^2) | Θ(n^2) | 0 | Θ(n^2) |
+| **Bubble Sort (Early Exit)** | Θ(n) | Θ(n^2) | 0 | Θ(n^2) |
+
+**Derivation Formula:**
+Nested loops for naive/selection execution sum to:
+Comparisons = (n-1) + (n-2) + ... + 1 = n(n-1)/2 == Θ(n^2)

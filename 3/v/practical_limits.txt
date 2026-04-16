@@ -1,0 +1,11 @@
+### 5. Practical Limits and Contrast with DP
+
+| Metric | Exhaustive Bit-Mask Search | Dynamic Programming (DP) |
+| :--- | :--- | :--- |
+| **Time Processing** | O(n * 2^n) | O(n * W) |
+| **Space Constraint** | O(1) extra space | O(n * W) extra space cache |
+| **CPU Saturation Limit**| Maxes out around n=30. Intractable long term. | Highly scalable up to billion operations natively. |
+| **Memory Limit** | Scales indefinitely with system memory. | Crushes memory limits quickly if Capacity (W) is massive. |
+
+**Conclusion**: 
+While DP acts exceptionally fast practically (pseudo-polynomial), exhaustive search guarantees operation without breaking memory RAM ceilings in highly unconstrained W problems due to maintaining optimal O(1) space.

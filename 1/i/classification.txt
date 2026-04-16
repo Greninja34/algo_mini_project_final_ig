@@ -1,0 +1,7 @@
+### 1. Classification Using Standard Taxonomy
+
+| Problem | Type | Standard Taxonomy Description |
+| :--- | :--- | :--- |
+| **(a) finding the shortest path in a road network** | Graph — Shortest Path | Identifying the route with minimum total weight between nodes in a network structurally modeled as a graph. |
+| **(b) scheduling jobs on a single machine to minimise latency** | Combinatorial Optimisation | Finding an optimal sequence permutation out of $n!$ possibilities to minimise a strict objective latency function. |
+| **(c) detecting duplicate entries in a large database** | Searching / Set Membership | Determining if an item being requested already exists within a data structure bounding a dataset. |

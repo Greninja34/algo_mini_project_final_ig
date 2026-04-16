@@ -1,0 +1,15 @@
+### 4. Experimental Running Time (Empirical vs Theoretical)
+
+Based on actual testing in C compiled with -O0:
+
+| n Size | Execution Time (s) | Growth Factor Ratio |
+| :--- | :--- | :--- |
+| n=5 | 0.000006 s | - |
+| n=10 | 0.000191 s | ~ 31.8x |
+| n=15 | 0.006296 s | ~ 33.0x |
+| n=20 | 0.267110 s | ~ 42.4x |
+| n=25 | 8.241428 s | ~ 30.9x |
+
+**Conclusion:** 
+With step size 5, expected ratio is 2^5 = 32x.
+The theoretical expected growth and the practical measurements exhibit clean, matching exponential scaling lines mapping tightly to O(2^n). (Ref: plot_knapsack.py).
